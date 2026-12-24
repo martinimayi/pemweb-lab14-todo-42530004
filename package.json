@@ -1,0 +1,21 @@
+{
+  "name": "pemweb-lab14-todo-42530004",
+  "version": "1.0.0",
+  "description": "Aplikasi Full-Stack Todo List TaskFlow - Praktikum Pemrograman Web Pertemuan 14",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
