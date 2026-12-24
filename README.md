@@ -2,6 +2,7 @@
 
 Aplikasi pengelola tugas kuliah berbasis **Node.js, Express, MySQL, dan Vanilla ES6+ Fetch API**.
 
+- **Nama:** Ni Wayan Jati Martini
 - **NIM:** 42530004
 - **Mata Kuliah:** Pemrograman Web (4 SKS) - Semester Ganjil 2026/2027
 
